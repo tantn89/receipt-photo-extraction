@@ -36,8 +36,10 @@ def service_account_session(key_file: Path) -> Session:
     from google.auth.transport.requests import AuthorizedSession
     from google.oauth2 import service_account
 
-    creds = service_account.Credentials.from_service_account_file(str(key_file), scopes=SCOPES)
-    session: Session = AuthorizedSession(creds)
+    # google-auth ships without complete type hints.
+    creds = service_account.Credentials.from_service_account_file(  # type: ignore[no-untyped-call]
+        str(key_file), scopes=SCOPES)
+    session: Session = AuthorizedSession(creds)  # type: ignore[no-untyped-call]
     return session
 
 
