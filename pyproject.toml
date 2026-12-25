@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "receipt-photo-extraction"
+version = "0.1.0"
+description = "Phone photos and scans of receipts to checked rows, with a vision LLM and a review queue"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.14,<3",
+  "pillow>=13.0,<14",
+  "numpy>=2.5,<3",
+  "opencv-python-headless>=5.1,<6",
+  "pypdfium2>=5.15,<6",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2,<10", "ruff>=0.17.6,<0.18", "mypy>=2.4,<3"]
+
+[project.scripts]
+receipts = "receipt_extraction.cli:main"
+
+[tool.uv]
+# Supply-chain rule: resolve only releases that have been public for at least two weeks.
+exclude-newer = "2026-12-11T00:00:00Z"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/receipt_extraction"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "S"]
+ignore = ["S101"]  # assert is how pytest checks
+
+[tool.ruff.lint.per-file-ignores]
+"src/receipt_extraction/datagen/**" = ["S311"]  # seeded synthetic data, reproducible by design
+"tests/**" = ["S311"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+mypy_path = "src"
+packages = ["receipt_extraction"]
+
+[[tool.mypy.overrides]]
+module = ["cv2.*", "pypdfium2.*", "pyarrow.*"]
+ignore_missing_imports = true

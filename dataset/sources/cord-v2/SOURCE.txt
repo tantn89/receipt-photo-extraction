@@ -1,0 +1,5 @@
+30 images from the CORD v2 test split (naver-clova-ix/cord-v2 on Hugging Face),
+chosen with seed 20261225. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Citation: Park et al., CORD: A Consolidated Receipt Dataset for Post-OCR Parsing, 2019.
+Images are re-encoded as JPEG (quality 85, long side at most 1400 px); nothing else is
+changed. cord-labels.json holds their original gt_parse labels.

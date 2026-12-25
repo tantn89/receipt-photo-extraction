@@ -1,0 +1,2 @@
+Copied from https://github.com/tantn89/invoice-approval-workflow at commit 229fbe2 (MIT licence, see LICENSE).
+Regenerate them there with `invoice-eval generate`; this project only rasterises them (src/receipt_extraction/datagen/invoice_scans.py).
