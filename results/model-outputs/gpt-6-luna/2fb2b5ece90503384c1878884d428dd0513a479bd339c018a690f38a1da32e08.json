@@ -1,0 +1,10 @@
+{
+ "key": "2fb2b5ece90503384c1878884d428dd0513a479bd339c018a690f38a1da32e08",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-09-22\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"14.36\",\"description\":\"Recycled copy paper A3 (ream)\",\"quantity\":\"4\",\"unit_price\":\"3.59\"},{\"amount\":\"18.60\",\"description\":\"Notebook A5 dotted\",\"quantity\":\"10\",\"unit_price\":\"1.86\"},{\"amount\":\"26.90\",\"description\":\"Shipping labels A6 (roll)\",\"quantity\":\"1\",\"unit_price\":\"26.90\"},{\"amount\":\"25.46\",\"description\":\"Business cards, matte (500)\",\"quantity\":\"2\",\"unit_price\":\"12.73\"},{\"amount\":\"17.71\",\"description\":\"Cardstock 250 gsm (100 sheets)\",\"quantity\":\"1\",\"unit_price\":\"17.71\"},{\"amount\":\"27.97\",\"description\":\"Printed letterhead (1000)\",\"quantity\":\"1\",\"unit_price\":\"27.97\"},{\"amount\":\"22.98\",\"description\":\"Presentation folders (50)\",\"quantity\":\"1\",\"unit_price\":\"22.98\"}],\"payment_method\":null,\"subtotal\":\"153.98\",\"tax\":\"0.00\",\"tip\":null,\"total\":\"153.98\",\"vendor\":\"Acme Paper Goods Inc\"}",
+  "prompt_tokens": 2960,
+  "completion_tokens": 325,
+  "latency_s": 9.7
+ }
+}

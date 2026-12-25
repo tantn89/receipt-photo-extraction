@@ -1,0 +1,5 @@
+key,file,vendor,date,currency,subtotal,tax,total,payment_method,document_type,processed_at
+9f0e776733d22c91ff8b018dca5b563e5340325973623943c17a91efd5e841f0,rcp-011.jpg,Bäckerei Sonnenhof,2026-06-13,EUR,35.10,2.46,37.56,Bar,receipt,20261225T152052Z
+f658217feff8421457412cdc0d2f3967eaf3c8afd8eae5e2722fa2e2e723f755,rcp-022.jpg,Siêu thị Mini Phúc An,2026-09-24,VND,522500,41800,564300,Chuyển khoản,receipt,20261225T152052Z
+02a4071356b2a151de227ac17becaf60247d4358d7d7d3c66841b0052a53e039,rcp-041.jpg,Thornbury Stationers,2026-08-23,GBP,19.49,3.90,23.39,Cash,receipt,20261225T152052Z
+ed525310bbfacf8679c0ad10af215c0cfa9cc462bb668575278b1f79e2be1c18,scn-002.jpg,"Siam Cloud Hosting Co., Ltd.",2026-10-24,USD,124.00,0.00,124.00,,invoice,20261225T152052Z

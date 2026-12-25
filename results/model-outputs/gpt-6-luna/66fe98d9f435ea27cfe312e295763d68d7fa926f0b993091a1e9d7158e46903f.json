@@ -1,0 +1,10 @@
+{
+ "key": "66fe98d9f435ea27cfe312e295763d68d7fa926f0b993091a1e9d7158e46903f",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"40000\",\"description\":\"XXL Crispy Chicken\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"Sedang\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"40000\",\"vendor\":null}",
+  "prompt_tokens": 2120,
+  "completion_tokens": 106,
+  "latency_s": 5.92
+ }
+}

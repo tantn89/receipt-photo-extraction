@@ -1,0 +1,10 @@
+{
+ "key": "aa6b8e75c2b7ed422c9653b8733cb6cf627d7a188972d583951b2bb50be96ba9",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-05-23\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"7.50\",\"description\":\"Croque-monsieur\",\"quantity\":\"1\",\"unit_price\":\"7.50\"},{\"amount\":\"8.40\",\"description\":\"Café crème\",\"quantity\":\"3\",\"unit_price\":\"2.80\"},{\"amount\":\"7.80\",\"description\":\"Jus d'orange\",\"quantity\":\"2\",\"unit_price\":\"3.90\"},{\"amount\":\"12.60\",\"description\":\"Tarte aux pommes\",\"quantity\":\"3\",\"unit_price\":\"4.20\"}],\"payment_method\":\"Visa ****7745\",\"subtotal\":\"36.30\",\"tax\":\"2.54\",\"tip\":null,\"total\":\"38.84\",\"vendor\":\"Café des Arcades\"}",
+  "prompt_tokens": 2009,
+  "completion_tokens": 172,
+  "latency_s": 6.86
+ }
+}

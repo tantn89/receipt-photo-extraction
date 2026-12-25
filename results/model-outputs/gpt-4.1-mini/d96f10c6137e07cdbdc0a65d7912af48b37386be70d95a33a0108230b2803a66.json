@@ -1,0 +1,10 @@
+{
+ "key": "d96f10c6137e07cdbdc0a65d7912af48b37386be70d95a33a0108230b2803a66",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"25.000\",\"description\":\"Lemon Tea (L)\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"5.000\",\"description\":\"Extra Jelly Lychee\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"30.000\",\"vendor\":null}",
+  "prompt_tokens": 2294,
+  "completion_tokens": 107,
+  "latency_s": 6.31
+ }
+}

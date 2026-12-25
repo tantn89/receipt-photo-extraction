@@ -1,0 +1,10 @@
+{
+ "key": "b5f0c4a4b633f478ef08513171458c2910b73a78a603866144843194eba0e518",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"10000\",\"description\":\"TWIST STRAWBERRY DONUT\",\"quantity\":\"1\",\"unit_price\":\"10000\"},{\"amount\":\"17000\",\"description\":\"TLJ CROQUETTE\",\"quantity\":\"1\",\"unit_price\":\"17000\"},{\"amount\":\"16000\",\"description\":\"POTATO PEPPER BAGEL\",\"quantity\":\"1\",\"unit_price\":\"16000\"}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"43000\",\"vendor\":null}",
+  "prompt_tokens": 2128,
+  "completion_tokens": 141,
+  "latency_s": 14.95
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "9be18452554a0b454cd4d243c8aea26367382f880c936bf1bfe2a22c58870e61",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-10-24\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"42000\",\"description\":\"Nước mắm 500ml\",\"quantity\":\"1\",\"unit_price\":\"42000\"},{\"amount\":\"36500\",\"description\":\"Sữa tươi 1L\",\"quantity\":\"1\",\"unit_price\":\"36500\"},{\"amount\":\"64000\",\"description\":\"Trứng gà (10)\",\"quantity\":\"2\",\"unit_price\":\"32000\"},{\"amount\":\"185000\",\"description\":\"Gạo ST25 5kg\",\"quantity\":\"1\",\"unit_price\":\"185000\"}],\"payment_method\":\"Tiền mặt\",\"subtotal\":\"327500\",\"tax\":\"32750\",\"tip\":null,\"total\":\"360250\",\"vendor\":\"Siêu thị Mini Phúc An\"}",
+  "prompt_tokens": 2648,
+  "completion_tokens": 181,
+  "latency_s": 11.16
+ }
+}

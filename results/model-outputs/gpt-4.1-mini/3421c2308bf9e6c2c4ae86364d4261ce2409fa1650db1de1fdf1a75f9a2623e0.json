@@ -1,0 +1,10 @@
+{
+ "key": "3421c2308bf9e6c2c4ae86364d4261ce2409fa1650db1de1fdf1a75f9a2623e0",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":null,\"date\":\"2023-04-18\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"17500\",\"description\":\"J.STB PROMO\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"46000\",\"description\":\"Y.B.BAT\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"27500\",\"description\":\"Y.BASO PROM\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"91000\",\"vendor\":\"SAMS\"}",
+  "prompt_tokens": 2048,
+  "completion_tokens": 130,
+  "latency_s": 3.82
+ }
+}

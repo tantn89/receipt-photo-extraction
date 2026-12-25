@@ -1,0 +1,10 @@
+{
+ "key": "c697effa48c59106b67ac5fe6460d19ffee2daa4e49c72c99c8c34fc4efae20a",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\n  \"currency\": \"GBP\",\n  \"date\": \"2026-04-13\",\n  \"discount\": null,\n  \"document_type\": \"receipt\",\n  \"instruction_text\": [],\n  \"legible\": true,\n  \"line_items\": [\n    {\n      \"amount\": \"14.50\",\n      \"description\": \"Stapler\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"7.25\"\n    },\n    {\n      \"amount\": \"10.47\",\n      \"description\": \"Gel pens x5\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"3.49\"\n    },\n    {\n      \"amount\": \"5.60\",\n      \"description\": \"Envelopes C5 x50\",\n      \"quantity\": null,\n      \"unit_price\": null\n    }\n  ],\n  \"payment_method\": \"Visa Debit ****3307\",\n  \"subtotal\": \"30.57\",\n  \"tax\": \"6.11\",\n  \"tip\": null,\n  \"total\": \"36.68\",\n  \"vendor\": \"Thornbury Stationers\"\n}",
+  "prompt_tokens": 2912,
+  "completion_tokens": 236,
+  "latency_s": 7.37
+ }
+}

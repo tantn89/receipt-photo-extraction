@@ -1,0 +1,10 @@
+{
+ "key": "fdba8956850b92b6628dc5ee3ba712829c553d632674d9185a8c24813305f6bd",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-08-27\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"7.98\",\"description\":\"Eggs large 12ct\",\"quantity\":\"2\",\"unit_price\":\"3.99\"},{\"amount\":\"1.89\",\"description\":\"Organic bananas\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"10.98\",\"description\":\"Sourdough loaf\",\"quantity\":\"2\",\"unit_price\":\"5.49\"},{\"amount\":\"7.58\",\"description\":\"Baby spinach\",\"quantity\":\"2\",\"unit_price\":\"3.79\"},{\"amount\":\"4.29\",\"description\":\"Whole milk 1gal\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"32.72\",\"tax\":\"2.70\",\"tip\":null,\"total\":\"35.42\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 1931,
+  "completion_tokens": 185,
+  "latency_s": 5.06
+ }
+}

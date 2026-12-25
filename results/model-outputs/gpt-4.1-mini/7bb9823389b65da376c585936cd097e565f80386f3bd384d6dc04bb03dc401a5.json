@@ -1,0 +1,10 @@
+{
+ "key": "7bb9823389b65da376c585936cd097e565f80386f3bd384d6dc04bb03dc401a5",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"54000\",\"description\":\"Snack Lestari All\",\"quantity\":\"2\",\"unit_price\":\"27000\"},{\"amount\":\"14000\",\"description\":\"Bakery Aneka Sigir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll\",\"quantity\":\"2\",\"unit_price\":\"7000\"}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"68000\",\"vendor\":null}",
+  "prompt_tokens": 1238,
+  "completion_tokens": 128,
+  "latency_s": 2.5
+ }
+}

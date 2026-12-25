@@ -1,0 +1,10 @@
+{
+ "key": "07c82df704f9ef8ce5e859cb7acfc2d012824cef4cbb716ccfac085c4c425235",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-08-28\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"150.15\",\"description\":\"Zahnriemen HTD 8M\",\"quantity\":\"3\",\"unit_price\":\"50.05\"},{\"amount\":\"469.80\",\"description\":\"Wellendichtring 35x52x7\",\"quantity\":\"10\",\"unit_price\":\"46.98\"}],\"payment_method\":null,\"subtotal\":\"619.95\",\"tax\":\"0.00\",\"tip\":null,\"total\":\"594.95\",\"vendor\":\"Quellbrunn Werkzeug GmbH\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 133,
+  "latency_s": 8.01
+ }
+}

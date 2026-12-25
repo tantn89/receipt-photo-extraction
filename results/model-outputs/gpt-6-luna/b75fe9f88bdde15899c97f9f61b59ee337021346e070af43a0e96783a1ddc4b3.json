@@ -1,0 +1,10 @@
+{
+ "key": "b75fe9f88bdde15899c97f9f61b59ee337021346e070af43a0e96783a1ddc4b3",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"13000\",\"description\":\"Bubur Polos + Telur\",\"quantity\":null,\"unit_price\":\"13000\"}],\"payment_method\":null,\"subtotal\":\"13000\",\"tax\":null,\"tip\":null,\"total\":\"13000\",\"vendor\":null}",
+  "prompt_tokens": 2120,
+  "completion_tokens": 275,
+  "latency_s": 32.51
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "64bbb0cdce7a007d603739d5c1688086e8a93385478945fc84135a5292218629",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"54000\",\"description\":\"Snack Lestari Ali\",\"quantity\":\"2\",\"unit_price\":\"27000\"},{\"amount\":\"14000\",\"description\":null,\"quantity\":\"2\",\"unit_price\":\"7000\"}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"68000\",\"vendor\":null}",
+  "prompt_tokens": 1160,
+  "completion_tokens": 476,
+  "latency_s": 10.35
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "56a967b77e5d5771c5906493e05706fe9093cd3063b9330d6f5937fcccd8f7b4",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"17500\",\"description\":\"J.STB PROMO\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"46000\",\"description\":\"Y.B.BAT\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"27500\",\"description\":\"Y.BASO PROM\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"91000\",\"vendor\":\"SAMS\"}",
+  "prompt_tokens": 2048,
+  "completion_tokens": 125,
+  "latency_s": 4.74
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "4d8f1dee81ae63fec69b3aa9144c1580d1ede3985d2035b82e5480827818888d",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-08-14\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"7.98\",\"description\":\"Eggs large 12ct\",\"quantity\":\"2\",\"unit_price\":\"3.99\"},{\"amount\":\"10.98\",\"description\":\"Sourdough loaf\",\"quantity\":\"2\",\"unit_price\":\"5.49\"}],\"payment_method\":\"Cash\",\"subtotal\":\"18.96\",\"tax\":\"1.33\",\"tip\":null,\"total\":\"20.29\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 1814,
+  "completion_tokens": 120,
+  "latency_s": 5.65
+ }
+}

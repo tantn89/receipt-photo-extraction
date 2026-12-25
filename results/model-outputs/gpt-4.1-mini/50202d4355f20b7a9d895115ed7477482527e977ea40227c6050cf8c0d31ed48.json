@@ -1,0 +1,10 @@
+{
+ "key": "50202d4355f20b7a9d895115ed7477482527e977ea40227c6050cf8c0d31ed48",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"15000\",\"description\":\"Chicken HCC, 1Pcs\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"15000\",\"tax\":\"1500\",\"tip\":null,\"total\":\"16500\",\"vendor\":\"KFC\"}",
+  "prompt_tokens": 2423,
+  "completion_tokens": 87,
+  "latency_s": 7.81
+ }
+}

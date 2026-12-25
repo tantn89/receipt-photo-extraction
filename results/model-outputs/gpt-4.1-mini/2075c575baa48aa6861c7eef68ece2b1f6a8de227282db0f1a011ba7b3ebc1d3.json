@@ -1,0 +1,10 @@
+{
+ "key": "2075c575baa48aa6861c7eef68ece2b1f6a8de227282db0f1a011ba7b3ebc1d3",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"13.000\",\"description\":\"Subur Polos + Telur\",\"quantity\":\"1\",\"unit_price\":\"13.000\"}],\"payment_method\":null,\"subtotal\":\"13.000\",\"tax\":null,\"tip\":null,\"total\":\"13.000\",\"vendor\":null}",
+  "prompt_tokens": 2294,
+  "completion_tokens": 88,
+  "latency_s": 3.52
+ }
+}

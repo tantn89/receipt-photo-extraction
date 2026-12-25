@@ -1,0 +1,18 @@
+{
+  "run_id": "20261225T152052Z",
+  "model": "gpt-4.1-mini",
+  "routes": {
+    "posted": 4,
+    "needs_review": 5,
+    "dead_letter": 1
+  },
+  "skipped_already_processed": 0,
+  "deferred": [],
+  "prompt_tokens": 15487,
+  "completion_tokens": 1301,
+  "sheet_rows_written": {
+    "Receipts": 0,
+    "Needs review": 0
+  },
+  "cost_usd": 0.008276
+}

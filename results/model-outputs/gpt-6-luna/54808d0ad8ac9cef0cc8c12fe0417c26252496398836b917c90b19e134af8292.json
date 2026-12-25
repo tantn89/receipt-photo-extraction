@@ -1,0 +1,10 @@
+{
+ "key": "54808d0ad8ac9cef0cc8c12fe0417c26252496398836b917c90b19e134af8292",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-06-28\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"6.40\",\"description\":\"Milchkaffee\",\"quantity\":\"2\",\"unit_price\":\"3.20\"},{\"amount\":\"3.20\",\"description\":\"Croissant\",\"quantity\":\"2\",\"unit_price\":\"1.60\"},{\"amount\":\"7.60\",\"description\":\"Roggenbrot\",\"quantity\":\"2\",\"unit_price\":\"3.80\"}],\"payment_method\":\"Bar\",\"subtotal\":\"17.20\",\"tax\":\"1.20\",\"tip\":null,\"total\":\"18.40\",\"vendor\":\"Bäckerei Sonnenhof\"}",
+  "prompt_tokens": 2859,
+  "completion_tokens": 149,
+  "latency_s": 31.53
+ }
+}

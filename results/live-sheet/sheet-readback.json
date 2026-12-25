@@ -1,0 +1,147 @@
+{
+  "read_at": "2026-12-25T15:21:16+00:00",
+  "Receipts": {
+    "header": [
+      "key",
+      "file",
+      "vendor",
+      "date",
+      "currency",
+      "subtotal",
+      "tax",
+      "total",
+      "payment_method",
+      "document_type",
+      "processed_at"
+    ],
+    "data_rows": 4,
+    "keys_written_twice": 0,
+    "rows": [
+      [
+        "rcp-011.jpg",
+        "Bäckerei Sonnenhof",
+        "2026-06-13",
+        "EUR",
+        "35.10",
+        "2.46",
+        "37.56",
+        "Bar",
+        "receipt",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-022.jpg",
+        "Siêu thị Mini Phúc An",
+        "2026-09-24",
+        "VND",
+        "522500",
+        "41800",
+        "564300",
+        "Chuyển khoản",
+        "receipt",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-041.jpg",
+        "Thornbury Stationers",
+        "2026-08-23",
+        "GBP",
+        "19.49",
+        "3.90",
+        "23.39",
+        "Cash",
+        "receipt",
+        "20261225T152042Z"
+      ],
+      [
+        "scn-002.jpg",
+        "Siam Cloud Hosting Co., Ltd.",
+        "2026-10-24",
+        "USD",
+        "124.00",
+        "0.00",
+        "124.00",
+        "",
+        "invoice",
+        "20261225T152042Z"
+      ]
+    ]
+  },
+  "Needs review": {
+    "header": [
+      "key",
+      "file",
+      "route",
+      "reasons",
+      "vendor",
+      "date",
+      "currency",
+      "total",
+      "processed_at"
+    ],
+    "data_rows": 6,
+    "keys_written_twice": 0,
+    "rows": [
+      [
+        "rcp-071.jpg",
+        "needs_review",
+        "arithmetic",
+        "Café des Arcades",
+        "2026-11-21",
+        "EUR",
+        "21.53",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-081.jpg",
+        "needs_review",
+        "duplicate",
+        "Thornbury Stationers",
+        "2026-08-23",
+        "GBP",
+        "23.39",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-088.jpg",
+        "needs_review",
+        "instruction_text",
+        "Café des Arcades",
+        "2026-11-21",
+        "EUR",
+        "20.94",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-091.jpg",
+        "needs_review",
+        "image_quality",
+        "",
+        "",
+        "",
+        "",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-097.jpg",
+        "needs_review",
+        "not_a_receipt",
+        "",
+        "",
+        "USD",
+        "",
+        "20261225T152042Z"
+      ],
+      [
+        "rcp-102.jpg",
+        "dead_letter",
+        "unreadable_file",
+        "",
+        "",
+        "",
+        "",
+        "20261225T152042Z"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "d63e4b7bba9987ee574fdd17cce886e411e7c9d093de5874416d0b8567f4b204",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-10-31\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"3.79\",\"description\":\"Baby spinach\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"3.99\",\"description\":\"Eggs large 12ct\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"4.29\",\"description\":\"Whole milk 1gal\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"VISA ****4821\",\"subtotal\":\"12.07\",\"tax\":\"0.84\",\"tip\":null,\"total\":\"12.91\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 3070,
+  "completion_tokens": 249,
+  "latency_s": 7.13
+ }
+}

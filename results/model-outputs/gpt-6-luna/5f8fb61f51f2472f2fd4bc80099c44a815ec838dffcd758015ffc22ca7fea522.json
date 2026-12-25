@@ -1,0 +1,10 @@
+{
+ "key": "5f8fb61f51f2472f2fd4bc80099c44a815ec838dffcd758015ffc22ca7fea522",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-06-28\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"9.98\",\"description\":\"Cheddar block\",\"quantity\":\"2\",\"unit_price\":\"4.99\"},{\"amount\":\"7.98\",\"description\":\"Eggs large 12ct\",\"quantity\":\"2\",\"unit_price\":\"3.99\"}],\"payment_method\":\"Mastercard ****1190\",\"subtotal\":\"17.96\",\"tax\":\"1.17\",\"tip\":null,\"total\":\"19.13\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 3017,
+  "completion_tokens": 222,
+  "latency_s": 8.46
+ }
+}

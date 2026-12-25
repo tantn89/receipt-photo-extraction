@@ -1,0 +1,10 @@
+{
+ "key": "bfabeff191c81ee103909f0ed288d47596db4550ae62f276c4d0e0d14a81b84d",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-08-23\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"14.50\",\"description\":\"Stapler\",\"quantity\":\"2\",\"unit_price\":\"7.25\"},{\"amount\":\"4.99\",\"description\":\"A4 notebook\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"19.49\",\"tax\":\"3.90\",\"tip\":null,\"total\":\"23.39\",\"vendor\":\"Thornbury Stationers\"}",
+  "prompt_tokens": 3123,
+  "completion_tokens": 251,
+  "latency_s": 9.97
+ }
+}

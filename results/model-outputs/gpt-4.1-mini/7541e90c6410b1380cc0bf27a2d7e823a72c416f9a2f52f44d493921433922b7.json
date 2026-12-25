@@ -1,0 +1,10 @@
+{
+ "key": "7541e90c6410b1380cc0bf27a2d7e823a72c416f9a2f52f44d493921433922b7",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-11-21\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"3.25\",\"description\":\"Blueberry muffin\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"9.50\",\"description\":\"Latte 12oz\",\"quantity\":\"2\",\"unit_price\":\"4.75\"},{\"amount\":\"8.50\",\"description\":\"Drip coffee\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"8.50\",\"description\":\"Cold brew\",\"quantity\":\"2\",\"unit_price\":\"4.25\"}],\"payment_method\":\"Mastercard ****1190\",\"subtotal\":\"23.75\",\"tax\":\"1.54\",\"tip\":null,\"total\":\"25.29\",\"vendor\":\"Maple Street Coffee\"}",
+  "prompt_tokens": 1892,
+  "completion_tokens": 164,
+  "latency_s": 3.66
+ }
+}

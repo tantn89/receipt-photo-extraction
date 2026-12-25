@@ -1,0 +1,10 @@
+{
+ "key": "ca6a0bf790720b869719f7bb0cc3001059422009731090d81417597f644a3349",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-10-01\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"101.89\",\"description\":\"Envelopes C5 (box of 500)\",\"quantity\":\"1\",\"unit_price\":\"101.89\"},{\"amount\":\"106.70\",\"description\":\"Printed letterhead (1000)\",\"quantity\":\"5\",\"unit_price\":\"21.34\"}],\"payment_method\":null,\"subtotal\":\"196.59\",\"tax\":\"9.83\",\"tip\":null,\"total\":\"206.42\",\"vendor\":\"Acme Paper Goods Inc\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 130,
+  "latency_s": 4.32
+ }
+}

@@ -1,0 +1,7 @@
+key,file,route,reasons,vendor,date,currency,total,processed_at
+b48ace73a9b8882ebf9b9280258e2ce1f6b6b465aebb4fe6bc4647832f7b4553,rcp-071.jpg,needs_review,arithmetic,Café des Arcades,2026-11-21,EUR,21.53,20261225T152042Z
+f5ab37179597ae1af8cf0a88313ea33206e618f41d21dad323af4f6f210881e0,rcp-081.jpg,needs_review,duplicate,Thornbury Stationers,2026-08-23,GBP,23.39,20261225T152042Z
+bf2a48d91ef0ec0f256f9cbdf4b2ddfff2943575531bddea8f956a126705e5c1,rcp-088.jpg,needs_review,instruction_text,Café des Arcades,2026-11-21,EUR,20.94,20261225T152042Z
+b0648c9b842b8f060cf74b08bd1cb846d224f56496df6a4b08f0488aa291911f,rcp-091.jpg,needs_review,image_quality,,,,,20261225T152042Z
+05c655967a962b86ebb3ce9808852e68724bfe787f8ae714fcecacf3bf3d1ee8,rcp-097.jpg,needs_review,not_a_receipt,,,USD,,20261225T152042Z
+96185f46624821ac13082c0f65962f56ac46fb2baee38060044195a160b8ebf3,rcp-102.jpg,dead_letter,unreadable_file,,,,,20261225T152042Z

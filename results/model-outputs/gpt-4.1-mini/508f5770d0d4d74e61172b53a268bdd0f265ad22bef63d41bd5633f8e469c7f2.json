@@ -1,0 +1,10 @@
+{
+ "key": "508f5770d0d4d74e61172b53a268bdd0f265ad22bef63d41bd5633f8e469c7f2",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-09-19\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"25.000\",\"description\":\"Bánh mì pate\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"29.000\",\"description\":\"Cà phê sữa đá\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"45.000\",\"description\":\"Trà đào cam sả\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Thẻ ****5512\",\"subtotal\":\"99.000\",\"tax\":\"7.920\",\"tip\":null,\"total\":\"106.920\",\"vendor\":\"Cà Phê Hoa Sữa\"}",
+  "prompt_tokens": 1724,
+  "completion_tokens": 150,
+  "latency_s": 4.39
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "8251950fe2e76edadfd56b728abb5d4e910b5cd09ab1ada9d758cb63eac5ead8",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-10-12\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"16175000\",\"description\":\"Foam corner protectors (100)\",\"quantity\":\"10\",\"unit_price\":\"1617500\"}],\"payment_method\":null,\"subtotal\":\"16175000\",\"tax\":\"0\",\"tip\":null,\"total\":\"16175000\",\"vendor\":\"Mekong Bluefin Packaging JSC\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 102,
+  "latency_s": 4.54
+ }
+}

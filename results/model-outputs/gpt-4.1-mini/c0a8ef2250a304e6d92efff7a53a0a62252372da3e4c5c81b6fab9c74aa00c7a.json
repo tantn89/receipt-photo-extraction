@@ -1,0 +1,10 @@
+{
+ "key": "c0a8ef2250a304e6d92efff7a53a0a62252372da3e4c5c81b6fab9c74aa00c7a",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-04-15\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"5.49\",\"description\":\"Sourdough loaf\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"3.78\",\"description\":\"Organic bananas\",\"quantity\":\"2\",\"unit_price\":\"1.89\"},{\"amount\":\"4.29\",\"description\":\"Whole milk 1gal\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"14.97\",\"description\":\"Cheddar block\",\"quantity\":\"3\",\"unit_price\":\"4.99\"},{\"amount\":\"3.99\",\"description\":\"Eggs large 12ct\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"11.37\",\"description\":\"Baby spinach\",\"quantity\":\"3\",\"unit_price\":\"3.79\"}],\"payment_method\":\"Mastercard ****1190\",\"subtotal\":\"43.89\",\"tax\":\"3.07\",\"tip\":null,\"total\":\"46.96\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 1970,
+  "completion_tokens": 210,
+  "latency_s": 5.08
+ }
+}

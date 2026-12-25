@@ -1,0 +1,10 @@
+{
+ "key": "1f3ca324f2dbaeab0491b9af105375a04b54246bc59420abfc2872c2fc75786b",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"18000\",\"description\":\"XXI Java Tea (M)\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"30000\",\"description\":\"Combo 2\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"48000\",\"vendor\":\"XXI café\"}",
+  "prompt_tokens": 2203,
+  "completion_tokens": 105,
+  "latency_s": 3.8
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "45b3a46054e219d60c63a8dcc7047467174fa42873671b02369f756e5b568683",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":\"0\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"68180\",\"description\":\"FL-Xmas 30 Off\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"PAKET SLICES\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"FL Cake - French Vanila SLC\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"PAKET SLICES\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"FL Cake - Green Tea SLC\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"PAKET SLICES\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"FL Cake - Belgium Choco SLC\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"NON TUNAI\",\"subtotal\":\"68180\",\"tax\":\"6818\",\"tip\":null,\"total\":\"75000\",\"vendor\":null}",
+  "prompt_tokens": 2128,
+  "completion_tokens": 231,
+  "latency_s": 12.84
+ }
+}
