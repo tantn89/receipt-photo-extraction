@@ -1,0 +1,10 @@
+{
+ "key": "534056e4648acc981ccce020e522b53b2e766c8c9be23c77a522c4c862a2c379",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"15000\",\"description\":\"BAKSO BNGKS\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"6000\",\"description\":\"GORENGAN\",\"quantity\":\"6\",\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"21000\",\"vendor\":null}",
+  "prompt_tokens": 905,
+  "completion_tokens": 260,
+  "latency_s": 6.55
+ }
+}

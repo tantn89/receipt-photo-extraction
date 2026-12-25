@@ -1,0 +1,10 @@
+{
+ "key": "92c38faf26bd793b504d7084cb92b731e80d3a718b234e42e829ac4f7bd04935",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"9500.00\",\"description\":\"2005-CHEESE JOHN\",\"quantity\":\"1\",\"unit_price\":\"9500.00\"}],\"payment_method\":\"Cash\",\"subtotal\":\"9500.00\",\"tax\":null,\"tip\":null,\"total\":\"9500.00\",\"vendor\":null}",
+  "prompt_tokens": 1280,
+  "completion_tokens": 92,
+  "latency_s": 3.24
+ }
+}

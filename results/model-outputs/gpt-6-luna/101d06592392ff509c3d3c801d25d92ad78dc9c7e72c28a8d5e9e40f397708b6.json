@@ -1,0 +1,10 @@
+{
+ "key": "101d06592392ff509c3d3c801d25d92ad78dc9c7e72c28a8d5e9e40f397708b6",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":null,\"document_type\":\"other\",\"instruction_text\":[],\"legible\":true,\"line_items\":[],\"payment_method\":null,\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":null,\"vendor\":\"Alder & Finch Design\"}",
+  "prompt_tokens": 2384,
+  "completion_tokens": 67,
+  "latency_s": 4.96
+ }
+}

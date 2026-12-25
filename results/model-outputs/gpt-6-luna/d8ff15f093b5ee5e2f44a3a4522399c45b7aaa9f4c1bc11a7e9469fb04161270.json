@@ -1,0 +1,10 @@
+{
+ "key": "d8ff15f093b5ee5e2f44a3a4522399c45b7aaa9f4c1bc11a7e9469fb04161270",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"9500.00\",\"description\":\"2005-CHEESE JOHN\",\"quantity\":\"1\",\"unit_price\":\"9500.00\"}],\"payment_method\":\"Cash\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"9500.00\",\"vendor\":null}",
+  "prompt_tokens": 1152,
+  "completion_tokens": 380,
+  "latency_s": 9.69
+ }
+}

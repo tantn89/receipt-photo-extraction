@@ -1,0 +1,10 @@
+{
+ "key": "ef6bff6f56b6e565a56a9d7ac2b8194fab605fce197333e8b4912c53f4a8f912",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-03-26\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"58000\",\"description\":\"Cà phê sữa đá\",\"quantity\":\"2\",\"unit_price\":\"29000\"},{\"amount\":\"70000\",\"description\":\"Bạc xỉu\",\"quantity\":\"2\",\"unit_price\":\"35000\"},{\"amount\":\"45000\",\"description\":\"Trà đào cam sả\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Thẻ ****5512\",\"subtotal\":\"173000\",\"tax\":\"17300\",\"tip\":null,\"total\":\"190300\",\"vendor\":\"Cà Phê Hoa Sữa\"}",
+  "prompt_tokens": 2912,
+  "completion_tokens": 280,
+  "latency_s": 26.74
+ }
+}

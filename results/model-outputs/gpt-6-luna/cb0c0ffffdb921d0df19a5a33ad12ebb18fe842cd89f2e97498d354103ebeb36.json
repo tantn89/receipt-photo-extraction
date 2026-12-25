@@ -1,0 +1,10 @@
+{
+ "key": "cb0c0ffffdb921d0df19a5a33ad12ebb18fe842cd89f2e97498d354103ebeb36",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-08-14\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"6.80\",\"description\":\"Flat white\",\"quantity\":\"2\",\"unit_price\":\"3.40\"},{\"amount\":\"9.00\",\"description\":\"Bacon roll\",\"quantity\":\"2\",\"unit_price\":\"4.50\"},{\"amount\":\"20.85\",\"description\":\"Cream tea\",\"quantity\":\"3\",\"unit_price\":\"6.95\"}],\"payment_method\":\"Cash\",\"subtotal\":\"36.65\",\"tax\":\"7.33\",\"tip\":null,\"total\":\"43.98\",\"vendor\":\"The Copper Kettle\"}",
+  "prompt_tokens": 2859,
+  "completion_tokens": 211,
+  "latency_s": 18.64
+ }
+}

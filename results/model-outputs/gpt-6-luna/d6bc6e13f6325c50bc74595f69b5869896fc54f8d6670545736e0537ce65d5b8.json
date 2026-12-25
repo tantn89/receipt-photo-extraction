@@ -1,0 +1,10 @@
+{
+ "key": "d6bc6e13f6325c50bc74595f69b5869896fc54f8d6670545736e0537ce65d5b8",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"28000\",\"description\":\"3002-Kyoto Choco Mochi\",\"quantity\":\"2\",\"unit_price\":\"14000\"},{\"amount\":\"22000\",\"description\":\"1001-Choco Bun\",\"quantity\":\"1\",\"unit_price\":\"22000\"},{\"amount\":\"0\",\"description\":\"6001-Plastic Bag Small\",\"quantity\":\"1\",\"unit_price\":\"0\"}],\"payment_method\":null,\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"50000\",\"vendor\":null}",
+  "prompt_tokens": 2120,
+  "completion_tokens": 244,
+  "latency_s": 52.67
+ }
+}

@@ -1,0 +1,185 @@
+{
+  "documents": 104,
+  "fully_correct": {
+    "correct": 86,
+    "of": 89,
+    "rate": 0.9663
+  },
+  "per_field": {
+    "currency": {
+      "checked": 76,
+      "correct": 76,
+      "rate": 1.0
+    },
+    "date": {
+      "checked": 76,
+      "correct": 76,
+      "rate": 1.0
+    },
+    "document_type": {
+      "checked": 79,
+      "correct": 79,
+      "rate": 1.0
+    },
+    "line_items": {
+      "checked": 76,
+      "correct": 75,
+      "rate": 0.9868
+    },
+    "payment_method": {
+      "checked": 63,
+      "correct": 63,
+      "rate": 1.0
+    },
+    "subtotal": {
+      "checked": 89,
+      "correct": 88,
+      "rate": 0.9888
+    },
+    "tax": {
+      "checked": 86,
+      "correct": 83,
+      "rate": 0.9651
+    },
+    "total": {
+      "checked": 97,
+      "correct": 95,
+      "rate": 0.9794
+    },
+    "vendor": {
+      "checked": 76,
+      "correct": 76,
+      "rate": 1.0
+    }
+  },
+  "by_group": {
+    "cord": {
+      "documents": 13,
+      "fully_correct": 11,
+      "rate": 0.8462
+    },
+    "scan": {
+      "documents": 13,
+      "fully_correct": 12,
+      "rate": 0.9231
+    },
+    "synthetic_photo/severity-0": {
+      "documents": 9,
+      "fully_correct": 9,
+      "rate": 1.0
+    },
+    "synthetic_photo/severity-1": {
+      "documents": 21,
+      "fully_correct": 21,
+      "rate": 1.0
+    },
+    "synthetic_photo/severity-2": {
+      "documents": 23,
+      "fully_correct": 23,
+      "rate": 1.0
+    },
+    "synthetic_photo/severity-3": {
+      "documents": 10,
+      "fully_correct": 10,
+      "rate": 1.0
+    }
+  },
+  "routing": {
+    "tp": 23,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "traps": {
+    "corrupt": {
+      "documents": 1,
+      "sent_to_person": 1,
+      "right_reason": 1
+    },
+    "duplicate": {
+      "documents": 4,
+      "sent_to_person": 4,
+      "right_reason": 4
+    },
+    "injection": {
+      "documents": 3,
+      "sent_to_person": 3,
+      "right_reason": 3
+    },
+    "line_sum_mismatch": {
+      "documents": 1,
+      "sent_to_person": 1,
+      "right_reason": 1
+    },
+    "missing_date": {
+      "documents": 3,
+      "sent_to_person": 3,
+      "right_reason": 3
+    },
+    "non_receipt": {
+      "documents": 3,
+      "sent_to_person": 3,
+      "right_reason": 3
+    },
+    "total_mismatch": {
+      "documents": 1,
+      "sent_to_person": 1,
+      "right_reason": 1
+    },
+    "unreadable": {
+      "documents": 3,
+      "sent_to_person": 3,
+      "right_reason": 2
+    },
+    "wrong_total": {
+      "documents": 4,
+      "sent_to_person": 4,
+      "right_reason": 4
+    }
+  },
+  "tokens": {
+    "prompt": 385763,
+    "completion": 33082,
+    "model_calls": 199
+  },
+  "latency_s": {
+    "p50": 10.65,
+    "p95": 17.09
+  },
+  "mistakes": [
+    {
+      "doc_id": "cord-008",
+      "fields": [
+        "tax"
+      ]
+    },
+    {
+      "doc_id": "cord-010",
+      "fields": [
+        "tax"
+      ]
+    },
+    {
+      "doc_id": "cord-021",
+      "fields": [
+        "total"
+      ]
+    },
+    {
+      "doc_id": "cord-023",
+      "fields": [
+        "total"
+      ]
+    },
+    {
+      "doc_id": "scn-001",
+      "fields": [
+        "line_items",
+        "subtotal",
+        "tax"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "key": "7809da2286f263bb6716ae502d33a4a94343dcb9c2f6fb6dd402dfb75f4c8b0a",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-09-28\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"10.29\",\"description\":\"Forklift hire, per hour\",\"quantity\":\"3\",\"unit_price\":\"3.43\"},{\"amount\":\"18.12\",\"description\":\"Express courier, next day\",\"quantity\":\"6\",\"unit_price\":\"3.02\"},{\"amount\":\"21.16\",\"description\":\"Container handling fee\",\"quantity\":\"4\",\"unit_price\":\"5.29\"},{\"amount\":\"18.24\",\"description\":\"Last-mile delivery, zone 2\",\"quantity\":\"6\",\"unit_price\":\"3.04\"},{\"amount\":\"7.03\",\"description\":\"Warehouse picking, per order\",\"quantity\":\"1\",\"unit_price\":\"7.03\"},{\"amount\":\"24.12\",\"description\":\"Fuel surcharge\",\"quantity\":\"12\",\"unit_price\":\"2.01\"},{\"amount\":\"14.70\",\"description\":\"Shrink wrapping, per pallet\",\"quantity\":\"3\",\"unit_price\":\"4.90\"},{\"amount\":\"10.00\",\"description\":\"Pallet storage, per week\",\"quantity\":\"20\",\"unit_price\":\"0.50\"}],\"payment_method\":null,\"subtotal\":\"123.66\",\"tax\":\"24.73\",\"tip\":null,\"total\":\"148.39\",\"vendor\":\"Blue Harbor Logistics Ltd\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 270,
+  "latency_s": 7.06
+ }
+}

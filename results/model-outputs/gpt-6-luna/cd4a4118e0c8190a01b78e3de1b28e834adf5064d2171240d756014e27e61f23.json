@@ -1,0 +1,10 @@
+{
+ "key": "cd4a4118e0c8190a01b78e3de1b28e834adf5064d2171240d756014e27e61f23",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-11-16\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"48.72\",\"description\":\"Desk organiser, mesh\",\"quantity\":\"12\",\"unit_price\":\"4.06\"},{\"amount\":\"122.35\",\"description\":\"Whiteboard markers (set of 8)\",\"quantity\":\"5\",\"unit_price\":\"24.47\"},{\"amount\":\"138.96\",\"description\":\"Laser toner cartridge, black\",\"quantity\":\"12\",\"unit_price\":\"11.58\"},{\"amount\":\"79.84\",\"description\":\"Archive boxes (pack of 10)\",\"quantity\":\"4\",\"unit_price\":\"19.96\"},{\"amount\":\"124.18\",\"description\":\"Ring binders: A4 (pack of 10)\",\"quantity\":\"1\",\"unit_price\":\"124.18\"}],\"payment_method\":null,\"subtotal\":\"514.05\",\"tax\":\"0.00\",\"tip\":null,\"total\":\"514.05\",\"vendor\":\"Northwind Office Supplies\"}",
+  "prompt_tokens": 2960,
+  "completion_tokens": 216,
+  "latency_s": 9.77
+ }
+}

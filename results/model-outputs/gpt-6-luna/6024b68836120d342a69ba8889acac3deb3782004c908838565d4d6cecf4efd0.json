@@ -1,0 +1,10 @@
+{
+ "key": "6024b68836120d342a69ba8889acac3deb3782004c908838565d4d6cecf4efd0",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\n  \"currency\": \"USD\",\n  \"date\": null,\n  \"discount\": null,\n  \"document_type\": \"receipt\",\n  \"instruction_text\": [],\n  \"legible\": true,\n  \"line_items\": [\n    {\n      \"amount\": \"11.97\",\n      \"description\": \"Eggs large 12ct\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"3.99\"\n    },\n    {\n      \"amount\": \"4.29\",\n      \"description\": \"Whole milk 1gal\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.29\"\n    },\n    {\n      \"amount\": \"11.37\",\n      \"description\": \"Baby spinach\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"3.79\"\n    },\n    {\n      \"amount\": \"3.78\",\n      \"description\": \"Organic bananas\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"1.89\"\n    },\n    {\n      \"amount\": \"4.99\",\n      \"description\": \"Cheddar block\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.99\"\n    },\n    {\n      \"amount\": \"10.98\",\n      \"description\": \"Sourdough loaf\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5.49\"\n    }\n  ],\n  \"payment_method\": \"Mastercard ****1190\",\n  \"subtotal\": \"47.38\",\n  \"tax\": \"3.91\",\n  \"tip\": null,\n  \"total\": \"51.29\",\n  \"vendor\": \"Green Basket Market\"\n}",
+  "prompt_tokens": 2648,
+  "completion_tokens": 495,
+  "latency_s": 12.23
+ }
+}

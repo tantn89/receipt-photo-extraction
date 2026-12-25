@@ -1,0 +1,10 @@
+{
+ "key": "1a48d17687603a16257d91733e527c34e882e5f225933cdbd93791f56af72a7e",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"2600\",\"description\":\"TALAM UNGU\",\"quantity\":\"1\",\"unit_price\":\"5500\"},{\"amount\":\"3200\",\"description\":\"AREM - AREM\",\"quantity\":\"1\",\"unit_price\":\"3000\"},{\"amount\":\"7200\",\"description\":\"LEMPER\",\"quantity\":\"2\",\"unit_price\":\"9000\"},{\"amount\":\"0\",\"description\":\"MIKA SEDANG\",\"quantity\":\"1\",\"unit_price\":\"0\"},{\"amount\":\"0\",\"description\":\"PLASTIK KECIL\",\"quantity\":\"1\",\"unit_price\":\"0\"},{\"amount\":\"5000\",\"description\":\"TEH KOTAK\",\"quantity\":\"1\",\"unit_price\":\"5000\"}],\"payment_method\":\"CARD\",\"subtotal\":\"24500\",\"tax\":null,\"tip\":null,\"total\":\"24500\",\"vendor\":null}",
+  "prompt_tokens": 1591,
+  "completion_tokens": 193,
+  "latency_s": 3.91
+ }
+}

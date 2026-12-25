@@ -1,0 +1,10 @@
+{
+ "key": "f50d18da27eb992fe5e54e561d86cd78b7e63635c501e0eca5bf5a50f03f91ec",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-03-30\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"11.97\",\"description\":\"LED bulb 4-pack\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"5.99\",\"description\":\"Painter's tape\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"8.49\",\"description\":\"Utility knife\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"4.29\",\"description\":\"Sandpaper assort.\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"6.49\",\"description\":\"Wood screws 1-5/8in\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"VISA ****4821\",\"subtotal\":\"37.23\",\"tax\":\"3.07\",\"tip\":null,\"total\":\"40.30\",\"vendor\":\"Harbor Hardware\"}",
+  "prompt_tokens": 1853,
+  "completion_tokens": 186,
+  "latency_s": 4.78
+ }
+}

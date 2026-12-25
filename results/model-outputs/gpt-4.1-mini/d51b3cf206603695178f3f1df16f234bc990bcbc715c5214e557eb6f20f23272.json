@@ -1,0 +1,10 @@
+{
+ "key": "d51b3cf206603695178f3f1df16f234bc990bcbc715c5214e557eb6f20f23272",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-08-22\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"59.24\",\"description\":\"Druckluftkupplung NW 7,2\",\"quantity\":\"4\",\"unit_price\":\"14.81\"},{\"amount\":\"32.35\",\"description\":\"Kupplungsstück 24 mm\",\"quantity\":\"1\",\"unit_price\":\"32.35\"}],\"payment_method\":null,\"subtotal\":\"91.59\",\"tax\":\"17.40\",\"tip\":null,\"total\":\"108.99\",\"vendor\":\"Quellbrunn Werkzeug GmbH\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 133,
+  "latency_s": 6.67
+ }
+}

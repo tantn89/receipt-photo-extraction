@@ -1,0 +1,10 @@
+{
+ "key": "17c2a204fa20ef9ea8e53871c0bac8881b09a9f27deec60f5c31d70516bb1f95",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":false,\"line_items\":[{\"amount\":null,\"description\":null,\"quantity\":null,\"unit_price\":null}],\"payment_method\":null,\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":null,\"vendor\":null}",
+  "prompt_tokens": 1776,
+  "completion_tokens": 74,
+  "latency_s": 3.22
+ }
+}

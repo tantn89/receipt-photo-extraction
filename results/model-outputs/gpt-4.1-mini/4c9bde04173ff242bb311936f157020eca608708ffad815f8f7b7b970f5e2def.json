@@ -1,0 +1,10 @@
+{
+ "key": "4c9bde04173ff242bb311936f157020eca608708ffad815f8f7b7b970f5e2def",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"78000\",\"description\":\"XLB Org Park 10x\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"65000\",\"description\":\"Sicito Babi\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"58000\",\"description\":\"Hotplate Tahu\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"108000\",\"description\":\"DF Fish Fillet Garle\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"88000\",\"description\":\"LM Pork Belly\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"38800\",\"description\":\"Siew Mai\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"50000\",\"description\":\"Kwan Yin Cup\",\"quantity\":\"5\",\"unit_price\":null},{\"amount\":\"38000\",\"description\":\"Herbal Jelly\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"38000\",\"description\":\"Onde-Onde\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"561800\",\"tax\":\"42135\",\"tip\":\"60394\",\"total\":\"664329\",\"vendor\":null}",
+  "prompt_tokens": 2294,
+  "completion_tokens": 253,
+  "latency_s": 3.76
+ }
+}

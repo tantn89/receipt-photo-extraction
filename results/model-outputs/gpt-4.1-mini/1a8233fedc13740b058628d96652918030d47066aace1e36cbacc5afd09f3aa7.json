@@ -1,0 +1,10 @@
+{
+ "key": "1a8233fedc13740b058628d96652918030d47066aace1e36cbacc5afd09f3aa7",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-05-30\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"90000\",\"description\":\"Trà đào cam sả\",\"quantity\":\"2\",\"unit_price\":\"45000\"},{\"amount\":\"70000\",\"description\":\"Bạc xỉu\",\"quantity\":\"2\",\"unit_price\":\"35000\"}],\"payment_method\":\"Thẻ ****5512\",\"subtotal\":\"160000\",\"tax\":\"12800\",\"tip\":null,\"total\":\"172800\",\"vendor\":\"Cà Phê Hoa Sữa\"}",
+  "prompt_tokens": 1814,
+  "completion_tokens": 123,
+  "latency_s": 5.12
+ }
+}

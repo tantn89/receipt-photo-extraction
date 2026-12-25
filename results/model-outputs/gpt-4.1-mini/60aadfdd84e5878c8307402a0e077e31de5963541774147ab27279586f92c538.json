@@ -1,0 +1,10 @@
+{
+ "key": "60aadfdd84e5878c8307402a0e077e31de5963541774147ab27279586f92c538",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":\"0.00\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"45000.00\",\"description\":\"COPIA 1 /GB\",\"quantity\":\"1\",\"unit_price\":\"45000.00\"},{\"amount\":\"0.00\",\"description\":\"PLASTIC BAG RED CENTRAL SI\",\"quantity\":\"1\",\"unit_price\":\"0.00\"},{\"amount\":\"18000.00\",\"description\":\"COPIA 1 /GB\",\"quantity\":\"1\",\"unit_price\":\"18000.00\"}],\"payment_method\":\"DEBIT CARD\",\"subtotal\":\"63000.00\",\"tax\":null,\"tip\":null,\"total\":\"63000.00\",\"vendor\":null}",
+  "prompt_tokens": 2242,
+  "completion_tokens": 149,
+  "latency_s": 5.85
+ }
+}

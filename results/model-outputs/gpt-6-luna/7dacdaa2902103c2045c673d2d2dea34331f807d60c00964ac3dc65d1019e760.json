@@ -1,0 +1,10 @@
+{
+ "key": "7dacdaa2902103c2045c673d2d2dea34331f807d60c00964ac3dc65d1019e760",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"10909\",\"description\":\"COLD OCHA\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"54455\",\"description\":\"BCA PROMO\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"ABURA UDON SPICY\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"0\",\"description\":\"KAKKE UDON\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"12727\",\"description\":\"SKEWERED SHUMAI\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"12727\",\"description\":\"SKEWERED TOFU ROLL\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"13636\",\"description\":\"EBI TEMPURA\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"28182\",\"description\":\"KITSUNE UDON (KIDS)\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"BCA EDC\",\"subtotal\":\"132636\",\"tax\":\"13264\",\"tip\":null,\"total\":\"145900\",\"vendor\":null}",
+  "prompt_tokens": 2128,
+  "completion_tokens": 770,
+  "latency_s": 19.74
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "1d334355610cc17899f000912345e5bc493593ddc3e5fa376ebbef33a797327c",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-10-28\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"78.31\",\"description\":\"Keilriemen SPA 1250\",\"quantity\":\"1\",\"unit_price\":\"78.31\"},{\"amount\":\"104.56\",\"description\":\"Sensor induktiv M12\",\"quantity\":\"4\",\"unit_price\":\"26.14\"},{\"amount\":\"67.53\",\"description\":\"Montage, per hour\",\"quantity\":\"2.50\",\"unit_price\":\"27.01\"},{\"amount\":\"108.82\",\"description\":\"Sechskantschrauben M8x40 (100 St.)\",\"quantity\":\"2\",\"unit_price\":\"54.41\"},{\"amount\":\"144.01\",\"description\":\"Druckluftkupplung NW 7.2\",\"quantity\":\"1\",\"unit_price\":\"144.01\"},{\"amount\":\"174.79\",\"description\":\"Hydraulikschlauch DN10, 1 m\",\"quantity\":\"1\",\"unit_price\":\"174.79\"}],\"payment_method\":null,\"subtotal\":\"678.02\",\"tax\":\"0.00\",\"tip\":null,\"total\":\"678.02\",\"vendor\":\"Quellbrunn Werkzeug GmbH\"}",
+  "prompt_tokens": 2960,
+  "completion_tokens": 427,
+  "latency_s": 11.38
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "d3e5559a65b10750e49fcf47057231b826c92d13b2c14d8d604ed01aaf97c0e4",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"30000\",\"description\":\"Nasi Putih\",\"quantity\":\"3\",\"unit_price\":null},{\"amount\":\"7000\",\"description\":\"Nasi Tambah\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"40000\",\"description\":\"Ayam Pop\",\"quantity\":\"2\",\"unit_price\":null},{\"amount\":\"11000\",\"description\":\"Samabal SP\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"18000\",\"description\":\"Sambal Gabus Asin Cb\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"15000\",\"description\":\"Kerupuk Kuah\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"28500\",\"description\":\"Ikan Bawal Besar\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"10000\",\"description\":\"Telur Dadar\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"7000\",\"description\":\"Teh Es\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"9000\",\"description\":\"Teh Manis\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"4000\",\"description\":\"Es Batu\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"179500\",\"tax\":\"17950\",\"tip\":null,\"total\":\"197450\",\"vendor\":null}",
+  "prompt_tokens": 2048,
+  "completion_tokens": 294,
+  "latency_s": 4.13
+ }
+}

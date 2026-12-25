@@ -1,0 +1,10 @@
+{
+ "key": "a8b953bb31e2917f84e1cfe906128490b8a0350c7c136b331ced8cf5d7b8a100",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"78000\",\"description\":\"Tahu Isi\",\"quantity\":\"2\",\"unit_price\":null},{\"amount\":\"30000\",\"description\":\"Tea\",\"quantity\":\"5\",\"unit_price\":null},{\"amount\":\"297490\",\"description\":\"Kepiting 7-8.4ons - Chilly 0.7\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"47500\",\"description\":\"Udang Telur Asin - Regular\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"45000\",\"description\":\"Kailan 2 Rasa\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"25000\",\"description\":\"Mantau - 2 pcs\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"16000\",\"description\":\"Sweet Tea\",\"quantity\":\"2\",\"unit_price\":null},{\"amount\":\"42000\",\"description\":\"Nasi Putih\",\"quantity\":\"7\",\"unit_price\":null},{\"amount\":\"37500\",\"description\":\"Mantau - 3 pcs\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"618490\",\"tax\":\"61849\",\"tip\":null,\"total\":\"680500\",\"vendor\":null}",
+  "prompt_tokens": 2048,
+  "completion_tokens": 268,
+  "latency_s": 7.01
+ }
+}

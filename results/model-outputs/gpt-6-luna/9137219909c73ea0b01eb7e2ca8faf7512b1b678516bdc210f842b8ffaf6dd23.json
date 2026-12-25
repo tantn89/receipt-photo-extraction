@@ -1,0 +1,10 @@
+{
+ "key": "9137219909c73ea0b01eb7e2ca8faf7512b1b678516bdc210f842b8ffaf6dd23",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\n  \"currency\": \"EUR\",\n  \"date\": \"2026-11-29\",\n  \"discount\": null,\n  \"document_type\": \"receipt\",\n  \"instruction_text\": [],\n  \"legible\": true,\n  \"line_items\": [\n    {\n      \"amount\": \"2.20\",\n      \"description\": \"Brezel\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"1.10\"\n    },\n    {\n      \"amount\": \"2.90\",\n      \"description\": \"Apfelstrudel\",\n      \"quantity\": null,\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"9.60\",\n      \"description\": \"Milchkaffee\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"3.20\"\n    },\n    {\n      \"amount\": \"1.60\",\n      \"description\": \"Croissant\",\n      \"quantity\": null,\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"3.80\",\n      \"description\": \"Roggenbrot\",\n      \"quantity\": null,\n      \"unit_price\": null\n    }\n  ],\n  \"payment_method\": \"Visa ****7745\",\n  \"subtotal\": \"20.10\",\n  \"tax\": \"1.41\",\n  \"tip\": null,\n  \"total\": \"21.51\",\n  \"vendor\": \"Bäckerei Sonnenhof\"\n}",
+  "prompt_tokens": 2806,
+  "completion_tokens": 780,
+  "latency_s": 25.02
+ }
+}

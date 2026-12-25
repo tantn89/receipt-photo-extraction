@@ -1,0 +1,10 @@
+{
+ "key": "afdd967407c200d090b0f85b74073ec9a01251c6da434f657cbebb3c82e89bc6",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":\"-67.000\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"50500\",\"description\":\"GRILLED BABY POTATO (R\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"67000\",\"description\":\"HOT TUNA\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"67000\",\"description\":\"HOT TUNA\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"117500\",\"tax\":\"11070\",\"tip\":\"19557\",\"total\":\"148127\",\"vendor\":null}",
+  "prompt_tokens": 1591,
+  "completion_tokens": 131,
+  "latency_s": 4.19
+ }
+}

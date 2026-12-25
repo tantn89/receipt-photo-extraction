@@ -1,0 +1,10 @@
+{
+ "key": "296b4c9a798f850bb750ee81c3ef36ab151b682a55767896b642cfc7dc117443",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"240000\",\"description\":\"TICKET CP\",\"quantity\":\"4\",\"unit_price\":\"60000\"}],\"payment_method\":\"CASH\",\"subtotal\":\"240000\",\"tax\":null,\"tip\":null,\"total\":\"240000\",\"vendor\":null}",
+  "prompt_tokens": 1591,
+  "completion_tokens": 82,
+  "latency_s": 2.3
+ }
+}

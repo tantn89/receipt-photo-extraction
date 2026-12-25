@@ -1,0 +1,10 @@
+{
+ "key": "aae9743b95b6a921b1836e4e1421da0909a486ce90b02c71dfbe8b7aa5be385b",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-08-16\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"1.60\",\"description\":\"Croissant\",\"quantity\":\"1\",\"unit_price\":\"1.60\"},{\"amount\":\"2.90\",\"description\":\"Apfelstrudel\",\"quantity\":\"1\",\"unit_price\":\"2.90\"},{\"amount\":\"3.30\",\"description\":\"Brezel\",\"quantity\":\"3\",\"unit_price\":\"1.10\"}],\"payment_method\":\"Visa ****7745\",\"subtotal\":\"7.80\",\"tax\":\"1.48\",\"tip\":null,\"total\":\"9.28\",\"vendor\":\"Bäckerei Sonnenhof\"}",
+  "prompt_tokens": 2648,
+  "completion_tokens": 151,
+  "latency_s": 15.99
+ }
+}

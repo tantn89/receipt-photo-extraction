@@ -1,0 +1,10 @@
+{
+ "key": "e966b0fc60a4d3ccf455808f0410df1495c21c68cd79059f3516026cb97bcb5e",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-10-15\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"950400\",\"description\":\"Foam corner protectors (100)\",\"quantity\":\"12\",\"unit_price\":\"79200\"},{\"amount\":\"1036000\",\"description\":\"Packing tape 48 mm (6 rolls)\",\"quantity\":\"2\",\"unit_price\":\"518000\"},{\"amount\":\"950500\",\"description\":\"Printed product sleeve\",\"quantity\":\"5\",\"unit_price\":\"190100\"},{\"amount\":\"841600\",\"description\":\"Custom logo sticker (1000)\",\"quantity\":\"4\",\"unit_price\":\"210400\"},{\"amount\":\"696300\",\"description\":\"Paper void fill (bale)\",\"quantity\":\"1\",\"unit_price\":\"696300\"}],\"payment_method\":null,\"subtotal\":\"4474800\",\"tax\":\"0\",\"tip\":null,\"total\":\"4474800\",\"vendor\":\"Mekong Bluefin Packaging JSC\"}",
+  "prompt_tokens": 2960,
+  "completion_tokens": 277,
+  "latency_s": 8.46
+ }
+}

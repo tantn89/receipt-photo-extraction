@@ -1,0 +1,10 @@
+{
+ "key": "5569c1354d388f57472a613d1bfeb2e9e93e43a7455242402585de84060886cb",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-10-22\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"11.70\",\"description\":\"Jus d'orange\",\"quantity\":\"3\",\"unit_price\":\"3.90\"},{\"amount\":\"7.50\",\"description\":\"Croque-monsieur\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"EC-Karte\",\"subtotal\":\"19.20\",\"tax\":\"1.34\",\"tip\":null,\"total\":\"20.54\",\"vendor\":\"Café des Arcades\"}",
+  "prompt_tokens": 1776,
+  "completion_tokens": 122,
+  "latency_s": 5.9
+ }
+}

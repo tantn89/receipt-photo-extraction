@@ -1,0 +1,10 @@
+{
+ "key": "810da8409ad5169fb2c23846b0c85f19da7ca26b18d6110ec644f568dc9eac59",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-11-20\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"46.15\",\"description\":\"Hardback notebook; A4\",\"quantity\":\"1\",\"unit_price\":\"46.15\"},{\"amount\":\"78.41\",\"description\":\"Guest book; linen\",\"quantity\":\"1\",\"unit_price\":\"78.41\"},{\"amount\":\"108.72\",\"description\":\"Paper clips, large (1000)\",\"quantity\":\"4\",\"unit_price\":\"27.18\"},{\"amount\":\"125.85\",\"description\":\"Fountain pen ink; black (6)\",\"quantity\":\"3\",\"unit_price\":\"41.95\"}],\"payment_method\":null,\"subtotal\":\"359.13\",\"tax\":\"71.83\",\"tip\":null,\"total\":\"430.96\",\"vendor\":\"Pennwick Stationers Ltd\"}",
+  "prompt_tokens": 2960,
+  "completion_tokens": 323,
+  "latency_s": 9.24
+ }
+}

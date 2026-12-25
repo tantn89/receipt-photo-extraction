@@ -1,0 +1,10 @@
+{
+ "key": "7e1364fea9670983cf52af9722985c98695f3d45eaf16a8d0e376b848732a05d",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"230000\",\"description\":\"BANABERRY FRESH CREAM CAK\",\"quantity\":\"1\",\"unit_price\":\"230000\"}],\"payment_method\":\"CASH\",\"subtotal\":\"230000\",\"tax\":null,\"tip\":null,\"total\":\"230000\",\"vendor\":null}",
+  "prompt_tokens": 1591,
+  "completion_tokens": 88,
+  "latency_s": 4.91
+ }
+}

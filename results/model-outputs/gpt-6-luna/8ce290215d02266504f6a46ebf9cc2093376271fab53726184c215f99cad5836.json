@@ -1,0 +1,10 @@
+{
+ "key": "8ce290215d02266504f6a46ebf9cc2093376271fab53726184c215f99cad5836",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":\"-60000\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"60000\",\"description\":\"TICKET CP\",\"quantity\":\"2\",\"unit_price\":\"60000\"}],\"payment_method\":\"EDC CIMB NIAGA No: XX7730\",\"subtotal\":\"60000\",\"tax\":\"5455\",\"tip\":null,\"total\":\"60000\",\"vendor\":null}",
+  "prompt_tokens": 1152,
+  "completion_tokens": 619,
+  "latency_s": 16.88
+ }
+}

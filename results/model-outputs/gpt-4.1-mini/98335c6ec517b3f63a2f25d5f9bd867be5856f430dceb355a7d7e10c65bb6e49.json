@@ -1,0 +1,10 @@
+{
+ "key": "98335c6ec517b3f63a2f25d5f9bd867be5856f430dceb355a7d7e10c65bb6e49",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":\"2019-04-30\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"15000\",\"description\":\"BAKSO BNGKS\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"6000\",\"description\":\"GORENGAN\",\"quantity\":\"5\",\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"21000\",\"vendor\":\"WARUNG MAKAN HAI AN\"}",
+  "prompt_tokens": 946,
+  "completion_tokens": 115,
+  "latency_s": 3.23
+ }
+}

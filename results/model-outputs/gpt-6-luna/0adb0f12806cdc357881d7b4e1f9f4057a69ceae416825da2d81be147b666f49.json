@@ -1,0 +1,10 @@
+{
+ "key": "0adb0f12806cdc357881d7b4e1f9f4057a69ceae416825da2d81be147b666f49",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"78000\",\"description\":\"XLO Org Park 10x\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"65000\",\"description\":\"Sicika Babi\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"58000\",\"description\":\"Hotplate Tahu\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"108000\",\"description\":\"DF Fish Fillet Garlic\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"88000\",\"description\":\"LM Pork Belly\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"38800\",\"description\":\"Siew Mai\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"50000\",\"description\":\"Kwan Yin Cup\",\"quantity\":\"5\",\"unit_price\":null},{\"amount\":\"38000\",\"description\":\"Herbal jelly\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"38000\",\"description\":\"Onde-Onde\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"561800\",\"tax\":\"60394\",\"tip\":null,\"total\":\"664329\",\"vendor\":null}",
+  "prompt_tokens": 2120,
+  "completion_tokens": 632,
+  "latency_s": 14.36
+ }
+}

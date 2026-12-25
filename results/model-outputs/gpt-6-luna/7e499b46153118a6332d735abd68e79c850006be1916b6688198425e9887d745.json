@@ -1,0 +1,10 @@
+{
+ "key": "7e499b46153118a6332d735abd68e79c850006be1916b6688198425e9887d745",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":null,\"date\":null,\"discount\":null,\"document_type\":\"other\",\"instruction_text\":[],\"legible\":true,\"line_items\":[],\"payment_method\":null,\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":null,\"vendor\":null}",
+  "prompt_tokens": 2806,
+  "completion_tokens": 111,
+  "latency_s": 4.97
+ }
+}

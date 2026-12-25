@@ -1,0 +1,10 @@
+{
+ "key": "79a5873515ea329d3ed543e5ef5e85e9182f189e633e93247a21e043376bc282",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":\"2019-04-18\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"15000\",\"description\":\"BAKSO BNGKS\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"6000\",\"description\":\"GORENGAN\",\"quantity\":\"5\",\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"21000\",\"vendor\":\"PHO QUAN HAI AN\"}",
+  "prompt_tokens": 946,
+  "completion_tokens": 115,
+  "latency_s": 2.91
+ }
+}

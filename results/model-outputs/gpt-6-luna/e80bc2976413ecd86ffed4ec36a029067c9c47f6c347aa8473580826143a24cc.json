@@ -1,0 +1,10 @@
+{
+ "key": "e80bc2976413ecd86ffed4ec36a029067c9c47f6c347aa8473580826143a24cc",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-10-27\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"12.75\",\"description\":\"Cold brew\",\"quantity\":\"3\",\"unit_price\":\"4.25\"},{\"amount\":\"7.90\",\"description\":\"Bagel w/ cream cheese\",\"quantity\":\"2\",\"unit_price\":\"3.95\"}],\"payment_method\":\"Cash\",\"subtotal\":\"20.65\",\"tax\":\"1.34\",\"tip\":null,\"total\":\"21.99\",\"vendor\":\"Maple Street Coffee\"}",
+  "prompt_tokens": 3017,
+  "completion_tokens": 201,
+  "latency_s": 19.69
+ }
+}

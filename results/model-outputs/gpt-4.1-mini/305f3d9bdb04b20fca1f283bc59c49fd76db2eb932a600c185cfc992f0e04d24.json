@@ -1,0 +1,10 @@
+{
+ "key": "305f3d9bdb04b20fca1f283bc59c49fd76db2eb932a600c185cfc992f0e04d24",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-08-26\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":null,\"description\":\"Archive boxes (pack of 10)\",\"quantity\":\"4\",\"unit_price\":\"20.32\"},{\"amount\":null,\"description\":\"Laser toner cartridge, black\",\"quantity\":\"3\",\"unit_price\":\"45.58\"}],\"payment_method\":null,\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"236.01\",\"vendor\":\"Northwind Office Supplies\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 116,
+  "latency_s": 5.26
+ }
+}

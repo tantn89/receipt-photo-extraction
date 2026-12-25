@@ -1,0 +1,10 @@
+{
+ "key": "e7a5f5f0dd5d518bb6abb00c27f59eda6746941f2fc74a78179922cdc5ab01d0",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"20.000\",\"description\":\"THAI ICED TEA\",\"quantity\":\"1\",\"unit_price\":\"20.000\"},{\"amount\":\"20.000\",\"description\":\"THAI ICED TEA\",\"quantity\":\"1\",\"unit_price\":\"20.000\"}],\"payment_method\":\"Cash\",\"subtotal\":\"40.000\",\"tax\":null,\"tip\":null,\"total\":\"40.000\",\"vendor\":null}",
+  "prompt_tokens": 2203,
+  "completion_tokens": 114,
+  "latency_s": 8.06
+ }
+}

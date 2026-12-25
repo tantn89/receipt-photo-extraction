@@ -1,0 +1,10 @@
+{
+ "key": "5b41ba698c0efefc60c38c759fc6d7ba6dbfd5c3ca1da48ff37c937bb12b10b5",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":\"-60.000\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"60.000\",\"description\":\"TICKET CP\",\"quantity\":\"2\",\"unit_price\":\"60.000\"}],\"payment_method\":\"EDC CIMB NIAGA No: xx7730\",\"subtotal\":\"60.000\",\"tax\":\"5.455\",\"tip\":null,\"total\":\"60.000\",\"vendor\":\"CCV CINEMAS\"}",
+  "prompt_tokens": 1280,
+  "completion_tokens": 104,
+  "latency_s": 2.77
+ }
+}

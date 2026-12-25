@@ -1,0 +1,10 @@
+{
+ "key": "87d005239a704af1eece1cce33251984a75761d8654b68ef97de1ce4cfa4cc12",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-05-17\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"4.50\",\"description\":\"Bacon roll\",\"quantity\":\"1\",\"unit_price\":\"4.50\"},{\"amount\":\"3.40\",\"description\":\"Flat white\",\"quantity\":\"1\",\"unit_price\":\"3.40\"},{\"amount\":\"13.90\",\"description\":\"Cream tea\",\"quantity\":\"2\",\"unit_price\":\"6.95\"},{\"amount\":\"9.30\",\"description\":\"Earl Grey pot\",\"quantity\":\"3\",\"unit_price\":\"3.10\"}],\"payment_method\":\"Cash\",\"subtotal\":\"31.10\",\"tax\":\"6.22\",\"tip\":null,\"total\":\"40.43\",\"vendor\":\"The Copper Kettle\"}",
+  "prompt_tokens": 2859,
+  "completion_tokens": 579,
+  "latency_s": 23.44
+ }
+}

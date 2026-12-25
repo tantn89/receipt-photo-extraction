@@ -1,0 +1,10 @@
+{
+ "key": "1e0fe8bf23b53822344c875f9f372274d02f2444a1f182657131af215559e9b8",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"25000\",\"description\":\"Lemon Tea (L).\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"28000\",\"description\":\"Mike & Ike Original\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"28000\",\"description\":\"Mike & Berry\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"7000\",\"description\":\"Roti Keju Manis.\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":\"CASH\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"88000\",\"vendor\":null}",
+  "prompt_tokens": 2242,
+  "completion_tokens": 147,
+  "latency_s": 4.1
+ }
+}

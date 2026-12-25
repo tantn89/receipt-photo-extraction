@@ -1,0 +1,10 @@
+{
+ "key": "5ac54b36b97723779ad26aa44728b4d36dcf2a8cfcd7fcbac384123a36c56e00",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"79000\",\"description\":\"BLACK PEPPER MEATBALL PAS\",\"quantity\":\"1\",\"unit_price\":\"79000\"},{\"amount\":\"77000\",\"description\":\"TRUFFLE CREAM\",\"quantity\":\"1\",\"unit_price\":\"77000\"},{\"amount\":\"59000\",\"description\":\"EARL GREY MILK TEA\",\"quantity\":\"1\",\"unit_price\":\"59000\"}],\"payment_method\":null,\"subtotal\":\"215000\",\"tax\":\"22790\",\"tip\":null,\"total\":\"250690\",\"vendor\":null}",
+  "prompt_tokens": 3123,
+  "completion_tokens": 310,
+  "latency_s": 9.97
+ }
+}

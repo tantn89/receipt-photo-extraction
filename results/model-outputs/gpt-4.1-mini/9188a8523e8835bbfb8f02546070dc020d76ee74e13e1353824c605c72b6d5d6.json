@@ -1,0 +1,10 @@
+{
+ "key": "9188a8523e8835bbfb8f02546070dc020d76ee74e13e1353824c605c72b6d5d6",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"36.364\",\"description\":\"PILLON DUKIA\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"0\",\"description\":\"PLASTIK 25\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"36.364\",\"tax\":\"3.636\",\"tip\":null,\"total\":\"40.000\",\"vendor\":null}",
+  "prompt_tokens": 2242,
+  "completion_tokens": 109,
+  "latency_s": 5.4
+ }
+}

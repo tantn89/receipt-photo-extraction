@@ -1,0 +1,10 @@
+{
+ "key": "19e9bd975ca0f132017cc807dea121dea31df885a6a114782be80b508af2da7d",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-05-26\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"3.90\",\"description\":\"Jus d'orange\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"8.40\",\"description\":\"Tarte aux pommes\",\"quantity\":\"2\",\"unit_price\":\"4.20\"}],\"payment_method\":\"Bar\",\"subtotal\":\"12.30\",\"tax\":\"0.86\",\"tip\":null,\"total\":\"13.16\",\"vendor\":\"Café des Arcades\"}",
+  "prompt_tokens": 1776,
+  "completion_tokens": 119,
+  "latency_s": 14.02
+ }
+}

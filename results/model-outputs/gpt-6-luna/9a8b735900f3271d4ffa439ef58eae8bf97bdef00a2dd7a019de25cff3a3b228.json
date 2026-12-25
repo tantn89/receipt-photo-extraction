@@ -1,0 +1,10 @@
+{
+ "key": "9a8b735900f3271d4ffa439ef58eae8bf97bdef00a2dd7a019de25cff3a3b228",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":\"0.00\",\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"45000.00\",\"description\":\"COPIA 1 /GB\",\"quantity\":\"1\",\"unit_price\":\"45000.00\"},{\"amount\":\"0.00\",\"description\":\"PLASTIC BAG RED CENTRAL SI\",\"quantity\":\"1\",\"unit_price\":\"0.00\"},{\"amount\":\"18000.00\",\"description\":\"COPIA 1 /GB\",\"quantity\":\"1\",\"unit_price\":\"18000.00\"}],\"payment_method\":\"Card Payment DEBIT CARD\",\"subtotal\":null,\"tax\":null,\"tip\":null,\"total\":\"63000.00\",\"vendor\":null}",
+  "prompt_tokens": 2128,
+  "completion_tokens": 242,
+  "latency_s": 8.35
+ }
+}

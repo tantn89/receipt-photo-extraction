@@ -1,0 +1,10 @@
+{
+ "key": "fb005d5ba94c507c29deefeadf8b56ece55aff2161f7700d27df278f4735c73b",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"36.364\",\"description\":\"PILLON DURIA\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"0\",\"description\":\"PLASTIK 25\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"36.364\",\"tax\":\"3.636\",\"tip\":null,\"total\":\"40.000\",\"vendor\":null}",
+  "prompt_tokens": 2203,
+  "completion_tokens": 108,
+  "latency_s": 6.8
+ }
+}

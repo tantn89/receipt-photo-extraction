@@ -1,0 +1,10 @@
+{
+ "key": "3f4ca7da6352bd5015932db5d8bb2f693f9ebfe71a45c632db78cb22da462c98",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-04-25\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"16.47\",\"description\":\"Sourdough loaf\",\"quantity\":\"3\",\"unit_price\":\"5.49\"},{\"amount\":\"4.99\",\"description\":\"Cheddar block\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"3.79\",\"description\":\"Baby spinach\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"3.78\",\"description\":\"Organic bananas\",\"quantity\":\"2\",\"unit_price\":\"1.89\"}],\"payment_method\":\"VISA ****4821\",\"subtotal\":\"29.03\",\"tax\":\"2.39\",\"tip\":null,\"total\":\"31.42\",\"vendor\":\"Green Basket Market\"}",
+  "prompt_tokens": 2859,
+  "completion_tokens": 168,
+  "latency_s": 10.8
+ }
+}

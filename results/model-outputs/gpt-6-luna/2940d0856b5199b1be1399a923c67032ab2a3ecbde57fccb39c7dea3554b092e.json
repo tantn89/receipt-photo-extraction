@@ -1,0 +1,10 @@
+{
+ "key": "2940d0856b5199b1be1399a923c67032ab2a3ecbde57fccb39c7dea3554b092e",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"GBP\",\"date\":\"2026-09-28\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"21.75\",\"description\":\"Stapler\",\"quantity\":\"3\",\"unit_price\":\"7.25\"},{\"amount\":\"9.98\",\"description\":\"A4 notebook\",\"quantity\":\"2\",\"unit_price\":\"4.99\"},{\"amount\":\"11.20\",\"description\":\"Envelopes C5 x50\",\"quantity\":\"2\",\"unit_price\":\"5.60\"},{\"amount\":\"6.98\",\"description\":\"Gel pens x5\",\"quantity\":\"2\",\"unit_price\":\"3.49\"}],\"payment_method\":\"Contactless\",\"subtotal\":\"49.91\",\"tax\":\"9.98\",\"tip\":null,\"total\":\"59.89\",\"vendor\":\"Thornbury Stationers\"}",
+  "prompt_tokens": 2753,
+  "completion_tokens": 307,
+  "latency_s": 8.49
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "46ea6487b41d9b09167cfff7f599619645f33b878057b7b1e846f9db277de7f7",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"120000\",\"description\":\"BLIS WANITA\",\"quantity\":\"1\",\"unit_price\":\"120000\"},{\"amount\":\"0\",\"description\":\"SHOPPING BAG\",\"quantity\":\"1\",\"unit_price\":\"0\"}],\"payment_method\":\"CC.Visa.BCA\",\"subtotal\":\"120000\",\"tax\":null,\"tip\":null,\"total\":\"120000\",\"vendor\":null}",
+  "prompt_tokens": 1591,
+  "completion_tokens": 105,
+  "latency_s": 3.79
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "32a1761337350e8a2e91562b595b0948d69be87b4fd5c5d87d7b706c1ee86044",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"IDR\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"28636\",\"description\":\"Kupon 3\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Cash\",\"subtotal\":\"28636\",\"tax\":\"2864\",\"tip\":null,\"total\":\"31500\",\"vendor\":null}",
+  "prompt_tokens": 2128,
+  "completion_tokens": 364,
+  "latency_s": 9.85
+ }
+}

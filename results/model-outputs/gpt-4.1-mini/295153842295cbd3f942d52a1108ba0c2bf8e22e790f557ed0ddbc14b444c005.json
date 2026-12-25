@@ -1,0 +1,10 @@
+{
+ "key": "295153842295cbd3f942d52a1108ba0c2bf8e22e790f557ed0ddbc14b444c005",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"EUR\",\"date\":\"2026-11-29\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"2.20\",\"description\":\"Brezel\",\"quantity\":\"2\",\"unit_price\":\"1.10\"},{\"amount\":\"2.90\",\"description\":\"Apfelstrudel\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"9.60\",\"description\":\"Milchkaffee\",\"quantity\":\"3\",\"unit_price\":\"3.20\"},{\"amount\":\"1.60\",\"description\":\"Croissant\",\"quantity\":null,\"unit_price\":null},{\"amount\":\"3.80\",\"description\":\"Roggenbrot\",\"quantity\":null,\"unit_price\":null}],\"payment_method\":\"Visa ****7745\",\"subtotal\":\"20.10\",\"tax\":\"1.41\",\"tip\":null,\"total\":\"21.51\",\"vendor\":\"Bäckerei Sonnenhof\"}",
+  "prompt_tokens": 1978,
+  "completion_tokens": 186,
+  "latency_s": 4.11
+ }
+}

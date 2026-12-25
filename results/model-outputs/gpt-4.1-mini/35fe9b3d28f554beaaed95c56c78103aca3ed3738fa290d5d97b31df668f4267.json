@@ -1,0 +1,10 @@
+{
+ "key": "35fe9b3d28f554beaaed95c56c78103aca3ed3738fa290d5d97b31df668f4267",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"VND\",\"date\":null,\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"79000\",\"description\":\"BLACK PEPPER MEATBALL PAS\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"77000\",\"description\":\"TRUFFLE CREAM\",\"quantity\":\"1\",\"unit_price\":null},{\"amount\":\"59000\",\"description\":\"EARL GREY MILK TEA\",\"quantity\":\"1\",\"unit_price\":null}],\"payment_method\":null,\"subtotal\":\"215000\",\"tax\":\"22790\",\"tip\":null,\"total\":\"250690\",\"vendor\":null}",
+  "prompt_tokens": 1737,
+  "completion_tokens": 132,
+  "latency_s": 4.2
+ }
+}

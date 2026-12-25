@@ -1,0 +1,10 @@
+{
+ "key": "cc72c65a6e935b7bb892d9e8be0d5e68e1d515a5c01f09359ddf429a0d4a5aee",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\n  \"currency\": \"IDR\",\n  \"date\": null,\n  \"discount\": null,\n  \"document_type\": \"receipt\",\n  \"instruction_text\": [],\n  \"legible\": true,\n  \"line_items\": [\n    {\n      \"amount\": \"78000\",\n      \"description\": \"Tahu Isi\",\n      \"quantity\": \"2\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"30000\",\n      \"description\": \"Tea\",\n      \"quantity\": \"5\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"257490\",\n      \"description\": \"Kepiting 7-8.4 ons - Chilly\",\n      \"quantity\": \"1\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"47500\",\n      \"description\": \"Udang Telur Asin - Regular\",\n      \"quantity\": \"1\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"45000\",\n      \"description\": \"Kailan 2 Rasa\",\n      \"quantity\": \"1\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"25000\",\n      \"description\": \"Mantau - 2 pcs\",\n      \"quantity\": \"1\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"16000\",\n      \"description\": \"Sweet Tea\",\n      \"quantity\": \"2\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"42000\",\n      \"description\": \"Nasi Putih\",\n      \"quantity\": \"7\",\n      \"unit_price\": null\n    },\n    {\n      \"amount\": \"37500\",\n      \"description\": \"Mantau - 3 pcs\",\n      \"quantity\": \"1\",\n      \"unit_price\": null\n    }\n  ],\n  \"payment_method\": null,\n  \"subtotal\": \"618490\",\n  \"tax\": \"61849\",\n  \"tip\": null,\n  \"total\": \"680500\",\n  \"vendor\": null\n}",
+  "prompt_tokens": 2542,
+  "completion_tokens": 639,
+  "latency_s": 16.13
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "36578fb62794d2d1c05659773884428e94fc390f253e4d6a2f86c0e6b902018b",
+ "reply": {
+  "model": "gpt-6-luna",
+  "content": "{\"currency\":\"VND\",\"date\":\"2026-05-19\",\"discount\":null,\"document_type\":\"receipt\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"185000\",\"description\":\"Gạo ST25 5kg\",\"quantity\":\"1\",\"unit_price\":\"185000\"},{\"amount\":\"109500\",\"description\":\"Sữa tươi 1L\",\"quantity\":\"3\",\"unit_price\":\"36500\"},{\"amount\":\"32000\",\"description\":\"Trứng gà (10)\",\"quantity\":\"1\",\"unit_price\":\"32000\"},{\"amount\":\"126000\",\"description\":\"Nước mắm 500ml\",\"quantity\":\"3\",\"unit_price\":\"42000\"},{\"amount\":\"224000\",\"description\":\"Mì gói (thùng)\",\"quantity\":\"2\",\"unit_price\":\"112000\"}],\"payment_method\":\"Tiền mặt\",\"subtotal\":\"676500\",\"tax\":\"67650\",\"tip\":null,\"total\":\"744150\",\"vendor\":\"Siêu thị Mini Phúc An\"}",
+  "prompt_tokens": 2648,
+  "completion_tokens": 403,
+  "latency_s": 10.09
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "dcef889f5339b9b79e6f9fd32792041ff3e169ce0a6caba7e74980e75c1f71a4",
+ "reply": {
+  "model": "gpt-4.1-mini",
+  "content": "{\"currency\":\"USD\",\"date\":\"2026-10-15\",\"discount\":null,\"document_type\":\"invoice\",\"instruction_text\":[],\"legible\":true,\"line_items\":[{\"amount\":\"35.37\",\"description\":\"Consulting, per hour\",\"quantity\":\"1.50\",\"unit_price\":\"23.58\"},{\"amount\":\"32.69\",\"description\":\"Load balancer, monthly\",\"quantity\":\"1\",\"unit_price\":\"32.69\"},{\"amount\":\"40.30\",\"description\":\"Bandwidth overage per TB\",\"quantity\":\"1\",\"unit_price\":\"40.30\"},{\"amount\":\"96.72\",\"description\":\"Virtual server 4 vCPU / 8 GB, monthly\",\"quantity\":\"2\",\"unit_price\":\"48.36\"}],\"payment_method\":null,\"subtotal\":\"205.08\",\"tax\":\"16.92\",\"tip\":null,\"total\":\"222.00\",\"vendor\":\"Siam Cloud Hosting Co., Ltd.\"}",
+  "prompt_tokens": 2125,
+  "completion_tokens": 184,
+  "latency_s": 5.41
+ }
+}
