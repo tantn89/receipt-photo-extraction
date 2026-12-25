@@ -22,7 +22,8 @@ from receipt_extraction.pipeline import Settings
 from receipt_extraction.run_folder import run_folder
 from receipt_extraction.state import StateStore
 
-MODEL_OUTPUTS = Path("results/model-outputs")
+MODEL_OUTPUTS = Path("results/model-outputs")  # dataset replies, committed as evidence
+RUN_REPLIES = Path("state/model-replies")  # replies about your own files: git-ignored with state/
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -34,6 +35,8 @@ def main(argv: list[str] | None = None) -> int:
     run.add_argument("--two-pass", action="store_true")
     run.add_argument("--state", type=Path, default=Path("state/receipts.db"))
     run.add_argument("--results", type=Path, default=Path("out/runs"))
+    run.add_argument("--store", type=Path, default=RUN_REPLIES,
+                     help="where model replies are recorded (they hold the extracted data)")
     ds = sub.add_parser("make-dataset", help="regenerate dataset/ from the seed")
     ds.add_argument("--out", type=Path, default=Path("dataset"))
     ds.add_argument("--labels-only", action="store_true", help="skip writing images")
@@ -82,7 +85,7 @@ def _run(args: argparse.Namespace) -> int:
         sheets = SheetsLedger(service_account_session(Path(key_file)), sheet_id)
     state = StateStore(args.state)
     try:
-        report = run_folder(args.folder, RecordingClient(MODEL_OUTPUTS, HttpChatClient()),
+        report = run_folder(args.folder, RecordingClient(args.store, HttpChatClient()),
                             Settings(model=args.model, two_pass=args.two_pass), state,
                             args.results, sheets)
     finally:
