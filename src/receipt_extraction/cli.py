@@ -43,6 +43,8 @@ def main(argv: list[str] | None = None) -> int:
     ev.add_argument("--two-pass", action="store_true")
     ev.add_argument("--out", type=Path, required=True)
     ev.add_argument("--limit", type=int, default=None)
+    ev.add_argument("--store", type=Path, default=MODEL_OUTPUTS,
+                    help="where model replies are recorded; a new folder forces fresh calls")
     ev.add_argument("--replay-only", action="store_true",
                     help="use recorded model replies only; fail on anything not recorded")
     gr = sub.add_parser("grade", help="grade a saved run against the labels")
@@ -56,7 +58,7 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({"documents": len(labels), "out": args.out.as_posix()}))
     elif args.command == "eval-split":
         inner = None if args.replay_only else HttpChatClient()
-        client = RecordingClient(MODEL_OUTPUTS, inner)
+        client = RecordingClient(args.store, inner)
         rows = run_split(Path("dataset"), args.split, client, args.model, args.two_pass,
                          args.out, args.limit)
         print(json.dumps({"documents": len(rows), "out": args.out.as_posix()}))

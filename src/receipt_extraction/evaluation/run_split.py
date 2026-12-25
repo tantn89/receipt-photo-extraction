@@ -8,11 +8,13 @@ same run can be replayed and re-graded later with no model call.
 from __future__ import annotations
 
 import json
+import subprocess
 from datetime import date
 from pathlib import Path
 from typing import Any
 
 from receipt_extraction.checks import duplicate_key
+from receipt_extraction.extractor import PROMPT_VERSION
 from receipt_extraction.llm_client import ChatClient
 from receipt_extraction.pipeline import Settings, process
 
@@ -50,5 +52,15 @@ def run_split(dataset: Path, split: str, client: ChatClient, model: str, two_pas
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     (out / "run-config.json").write_text(json.dumps(
         {"split": split, "model": model, "two_pass": two_pass, "documents": len(rows),
-         "today": DATASET_AS_OF.isoformat()}, indent=2) + "\n", encoding="utf-8")
+         "today": DATASET_AS_OF.isoformat(), "prompt_version": PROMPT_VERSION,
+         "code_commit": _commit()}, indent=2) + "\n", encoding="utf-8")
     return rows
+
+
+def _commit() -> str | None:
+    try:
+        out = subprocess.run(["git", "rev-parse", "--short", "HEAD"],  # noqa: S607 - git on PATH
+                             capture_output=True, text=True, check=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return out.stdout.strip() or None
